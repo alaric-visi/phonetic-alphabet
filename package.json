@@ -1,0 +1,34 @@
+{
+  "name": "phonetic-alphabet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spell anything with a phonetic alphabet, hear it aloud, and learn it with a quiz. Works offline.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "e2e:ui": "playwright test --ui",
+    "test:all": "npm run typecheck && npm test && npm run e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-pwa": "^0.21.2",
+    "vitest": "^2.1.5"
+  },
+  "dependencies": {
+    "@fontsource/silkscreen": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
